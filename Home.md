@@ -40,56 +40,25 @@
 
 # Fall 2022
 
-**Sprint 1**
 
-* [Watch Presentation](https://youtu.be/93AMDtNU4Wc)
-* [Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint1/Deliverable_1.pdf) 
-* [Presentation.PPTX_downloading](https://drive.google.com/file/d/1SdBBIrqhNmk9LHL1faTS_CVNWZ-USeti/view)
-* [Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint1/Retrospective_spint1.pdf)
-
-| ACTIVITY                                        | PLAN START | PLAN DURATION | Due date   | Progress |
-|-------------------------------------------------|------------|---------------|------------|----------|
-| Project Start - group finalized 9/14/22         | 1          | 1             | 2022/9/14  | 100%     |
-| Pick Project Idea/ assign roles                 | 2          | 1             | 2022/9/21  | 100%     |
-| Project Description/Statement/Scope             | 2          | 1             | 2022/9/28  | 35%      |
-| Wiki Page/Working Agreement                     | 2          | 1             | 2022/9/28  | 10%      |
-| Review and finalize Sprint 1 - Project due 9/27 | 3          | 1             | 2022/9/28  | 85%      |
-| Front end development                           | 4          | 7             | 2022/11/15 | 0%       |
-| back end development                            | 4          | 7             | 2022/11/15 | 0%       |
-| Functional Prototype                            | 9          | 4             | 2022/11/15 | 0%       |
-| Quality Assurance testing                       | 10         | 4             | 2022/11/15 | 0%       |
-| Final Quality test - MVP Developed              | 12         | 2             | 2022/12/2  | 0%       |
-
-
-
-**Sprint 2**
-
-* [Watch Presentation](https://youtu.be/PlApqcpF93g)
-* [Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint2/Presentation_sprint%202.pdf) 
-* [Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint2/Retrospective_spint2.pdf)
-* [Burndown Chart](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint2/Burndown%20Chart_sprint2.pdf)
-
-
-**Sprint 3** 
-
-* [Watch Presentation](https://youtu.be/DxC--_kPSx8)
-* [Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint3/Presentation_sprint%203.pdf) 
-* [Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint3/Retrospective_spint3.pdf)
-* [Metrics](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint3/Metrics_sprint3.pdf)
-
-
-
-**Sprint 4** 
-
-* [Watch Presentation](https://youtu.be/5jH_bjCTpwM)
-* [Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint4/Presentation_sprint%204.pdf) 
-* [Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint4/Retrospective_spint4.pdf)
-* [Metrics](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint4/Metrics_sprint4.pdf)
-
-
+|**Sprints in Fall 2022** |  |  |  |  | Due Date |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| **Sprint 1**  |[Presentation](https://youtu.be/93AMDtNU4Wc)|[Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint1/Deliverable_1.pdf)|[Presentation.PPTX](https://drive.google.com/file/d/1SdBBIrqhNmk9LHL1faTS_CVNWZ-USeti/view)| [Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint1/Retrospective_spint1.pdf)| 2022-09-28 |
+| **Sprint 2**  |[Presentation](https://youtu.be/PlApqcpF93g)|[Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint2/Presentation_sprint%202.pdf)|[Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint2/Retrospective_spint2.pdf)| [Burndown Chart](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint2/Burndown%20Chart_sprint2.pdf)| 2022-10-26 |
+| **Sprint 3**  |[Presentation](https://youtu.be/DxC--_kPSx8)|[Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint3/Presentation_sprint%203.pdf)|[Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint3/Retrospective_spint3.pdf)| [Metrics](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint3/Metrics_sprint3.pdf)| 2022-11-23 |
+| **Sprint 4**  |[Presentation](https://youtu.be/5jH_bjCTpwM)|[Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint4/Presentation_sprint%204.pdf)|[Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint4/Retrospective_spint4.pdf)| [Metrics](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint4/Metrics_sprint4.pdf)| 2022-12-21 |
 
 **MVP for Fall 2022**
-* [Code](https://github.com/CarviS0302/Pace-MS-Capstone.git)
+* [Code](https://github.com/CarviS0302/Pace-MS-Capstone/tree/f29396851ac2786a22a1d0ea505d1ee7859427d7)
+
+# Spring 2023
+
+|**Sprints in Spring 2023** |  |  |  |  | Due Date |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| **Sprint 5**  |[Presentation](https://youtu.be/Pyaw61RZPv4)|[Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint5/Presentation_sprint%205.pdf)|[Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint5/Retrospective_spint5.pdf)| [Metrics](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint5/Metrics_sprint5.pdf)| 2023-02-07 |
+| **Sprint 6**  | | | | | 2023-03-07 |
+| **Sprint 7**  | | | | | 2023-04-04 |
+| **Sprint 8**  | | | | | 2023-05-02 |
 
 
 
