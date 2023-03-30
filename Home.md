@@ -1,6 +1,6 @@
 **Pace-MS-Capstone**
 # SkyNet
-<img src="https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/SkyNet_logo.png" width="650px" />
+<img src="https://github.com/htmw/Skynet/blob/main/documents/SkyNet_logo.png" width="650px" />
 
 
 
@@ -13,12 +13,12 @@
 
 
 **Documents** 
-|  **All**     | [(Download as Microsoft Excel)](https://github.com/CarviS0302/Pace-MS-Capstone/files/10249778/SkyNet_Product.Backlog.Test.Cases.xlsx) |
+|  **All**     | [(Download as Microsoft Excel)](https://github.com/htmw/Skynet/files/10249778/SkyNet_Product.Backlog.Test.Cases.xlsx) |
 |-------------------------|--------------------------------|
-|   **Product Backlog**              |[(view as PDF)](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/Backlog.pdf)|
-| **Test Cases**          | [(view as PDF)](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/Test%20Cases.pdf)|
+|   **Product Backlog**              |[(view as PDF)](https://github.com/htmw/Skynet/blob/main/documents/Backlog.pdf)|
+| **Test Cases**          | [(view as PDF)](https://github.com/htmw/Skynet/blob/main/documents/Test%20Cases.pdf)|
 
-**[Personas](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/personas.pdf)**
+**[Personas](https://github.com/htmw/Skynet/blob/main/documents/personas.pdf)**
 
 **[Techpaper](https://LinkPlaceholder)**
 
@@ -43,19 +43,19 @@
 
 |**Sprints in Fall 2022** |  |  |  |  | Due Date |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| **Sprint 1**  |[Presentation](https://youtu.be/93AMDtNU4Wc)|[Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint1/Deliverable_1.pdf)|[Presentation.PPTX](https://drive.google.com/file/d/1SdBBIrqhNmk9LHL1faTS_CVNWZ-USeti/view)| [Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint1/Retrospective_spint1.pdf)| 2022-09-28 |
-| **Sprint 2**  |[Presentation](https://youtu.be/PlApqcpF93g)|[Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint2/Presentation_sprint%202.pdf)|[Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint2/Retrospective_spint2.pdf)| [Burndown Chart](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint2/Burndown%20Chart_sprint2.pdf)| 2022-10-26 |
-| **Sprint 3**  |[Presentation](https://youtu.be/DxC--_kPSx8)|[Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint3/Presentation_sprint%203.pdf)|[Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint3/Retrospective_spint3.pdf)| [Metrics](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint3/Metrics_sprint3.pdf)| 2022-11-23 |
-| **Sprint 4**  |[Presentation](https://youtu.be/5jH_bjCTpwM)|[Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint4/Presentation_sprint%204.pdf)|[Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint4/Retrospective_spint4.pdf)| [Metrics](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint4/Metrics_sprint4.pdf)| 2022-12-21 |
+| **Sprint 1**  |[Presentation](https://youtu.be/93AMDtNU4Wc)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint1/Deliverable_1.pdf)|[Presentation.PPTX](https://drive.google.com/file/d/1SdBBIrqhNmk9LHL1faTS_CVNWZ-USeti/view)| [Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint1/Retrospective_spint1.pdf)| 2022-09-28 |
+| **Sprint 2**  |[Presentation](https://youtu.be/PlApqcpF93g)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint2/Presentation_sprint%202.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint2/Retrospective_spint2.pdf)| [Burndown Chart](https://github.com/htmw/Skynet/blob/main/documents/sprint2/Burndown%20Chart_sprint2.pdf)| 2022-10-26 |
+| **Sprint 3**  |[Presentation](https://youtu.be/DxC--_kPSx8)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint3/Presentation_sprint%203.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint3/Retrospective_spint3.pdf)| [Metrics](https://github.com/htmw/Skynet/blob/main/documents/sprint3/Metrics_sprint3.pdf)| 2022-11-23 |
+| **Sprint 4**  |[Presentation](https://youtu.be/5jH_bjCTpwM)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint4/Presentation_sprint%204.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint4/Retrospective_spint4.pdf)| [Metrics](https://github.com/htmw/Skynet/blob/main/documents/sprint4/Metrics_sprint4.pdf)| 2022-12-21 |
 
 **MVP for Fall 2022**
-* [Code](https://github.com/CarviS0302/Pace-MS-Capstone/tree/f29396851ac2786a22a1d0ea505d1ee7859427d7)
+* [Code](https://github.com/htmw/Skynet/tree/f29396851ac2786a22a1d0ea505d1ee7859427d7)
 
 # Spring 2023
 
 |**Sprints in Spring 2023** |  |  |  |  | Due Date |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| **Sprint 5**  |[Presentation](https://youtu.be/Pyaw61RZPv4)|[Deliverable Slides](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint5/Presentation_sprint%205.pdf)|[Retrospective](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint5/Retrospective_spint5.pdf)| [Metrics](https://github.com/CarviS0302/Pace-MS-Capstone/blob/main/documents/sprint5/Metrics_sprint5.pdf)| 2023-02-07 |
+| **Sprint 5**  |[Presentation](https://youtu.be/Pyaw61RZPv4)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint5/Presentation_sprint%205.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint5/Retrospective_spint5.pdf)| [Metrics](https://github.com/htmw/Skynet/blob/main/documents/sprint5/Metrics_sprint5.pdf)| 2023-02-07 |
 | **Sprint 6**  |[Presentation](https://youtu.be/5LeRl4pfquU)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint6/Presentation_sprint%206.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint6/Retrospective_spint6.pdf)| [Metrics](https://github.com/htmw/Skynet/blob/main/documents/sprint6/Metrics_sprint6.pdf)| 2023-03-07 |
 | **Sprint 7**  | | | | | 2023-04-04 |
 | **Sprint 8**  | | | | | 2023-05-02 |
