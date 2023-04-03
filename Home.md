@@ -57,7 +57,7 @@
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | **Sprint 5**  |[Presentation](https://youtu.be/Pyaw61RZPv4)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint5/Presentation_sprint%205.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint5/Retrospective_spint5.pdf)| [Metrics](https://github.com/htmw/Skynet/blob/main/documents/sprint5/Metrics_sprint5.pdf)| 2023-02-07 |
 | **Sprint 6**  |[Presentation](https://youtu.be/5LeRl4pfquU)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint6/Presentation_sprint%206.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint6/Retrospective_spint6.pdf)| [Metrics](https://github.com/htmw/Skynet/blob/main/documents/sprint6/Metrics_sprint6.pdf)| 2023-03-07 |
-| **Sprint 7**  |[Presentation](https://youtu.be/4n0-VphI2Yg)|[Deliverable Slides]([Presentation_sprint 7.pdf](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Presentation_sprint%207.pdf))|[Retrospective]([Retrospective_spint7.pdf](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Retrospective_spint7.pdf))| [Metrics]([Metrics_sprint7.pdf](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Metrics_sprint7.pdf))| 2023-04-04 |
+| **Sprint 7**  |[Presentation](https://youtu.be/4n0-VphI2Yg)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Presentation_sprint%207.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Retrospective_spint7.pdf)| [Metrics](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Metrics_sprint7.pdf)| 2023-04-04 |
 | **Sprint 8**  | | | | | 2023-05-02 |
 
 
