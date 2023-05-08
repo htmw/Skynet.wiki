@@ -12,22 +12,20 @@
 
 
 
-**Documents** 
-|  **All**     | [(Download as Microsoft Excel)](https://github.com/htmw/Skynet/files/10249778/SkyNet_Product.Backlog.Test.Cases.xlsx) |
+
+|  **Documents**   |  |
 |-------------------------|--------------------------------|
-|   **Product Backlog**              |[(view as PDF)](https://github.com/htmw/Skynet/blob/main/documents/Backlog.pdf)|
-| **Test Cases**          | [(view as PDF)](https://github.com/htmw/Skynet/blob/main/documents/Test%20Cases.pdf)|
-
-**[Personas](https://github.com/htmw/Skynet/blob/main/documents/personas.pdf)**
-
-**[Techpaper](https://LinkPlaceholder)**
+|  *Product Backlog*              |[(view as PDF)](https://github.com/htmw/Skynet/blob/main/documents/Backlog.pdf)|
+| *Test Cases*          | [(view as PDF)](https://github.com/htmw/Skynet/blob/main/documents/Test%20Cases.pdf)|
+| *Personas*          | [(view as PDF)](https://github.com/htmw/Skynet/blob/main/documents/personas.pdf)|
+| *Techpaper*          | [(view as PDF)](https://github.com/htmw/Skynet/blob/main/documents/SkyNetTechPaper.pdf)|
 
 
 # Team INFO
 
 | <img src="https://user-images.githubusercontent.com/82824125/197906865-ce73ad5f-3b67-4b9a-9572-78034e568b71.jpg" width="300px" /> | <img src="https://user-images.githubusercontent.com/82824125/197906866-5770d417-71d2-4720-a918-b481688dc9c2.jpg" width="300px" /> | <img src="https://user-images.githubusercontent.com/82824125/197906780-c81f2354-bf62-458d-85d6-77f11d83e211.png" width="300px" /> |
 | :-: | :-: | :-: |
-| [Josh Krinsky](https://github.com/Jkrin393) | [Kai Wang](https://github.com/CarviS0302) | [Pete McKechnie](https://i.ibb.co/prpFJjc/PeterMc.png) |
+| [Josh Krinsky](https://github.com/Jkrin393) | [Kai Wang](https://github.com/CarviS0302) | [Peter McKechnie](https://i.ibb.co/prpFJjc/PeterMc.png) |
 | jkrinsky91@gmail.com | kaywong0302@outlook.com | mckechniep@gmail.com |
 | <img src="https://user-images.githubusercontent.com/82824125/197906862-263bab74-ed00-49f1-85f2-fa1b31c39cd2.jpg" width="300px" /> | <img src="https://user-images.githubusercontent.com/82824125/197906869-a48cc932-d968-4b26-98d9-459574c418a2.jpg" width="300px" /> | <img src="https://user-images.githubusercontent.com/82824125/197906864-2bd49997-4341-4455-87f2-c415079bcff5.jpg" width="300px" /> |
 | [Houqi Zhan](https://github.com/HouqiZhan) | [Peter Torrente](https://github.com/pvtorrente) | [Jincheng Zou](https://github.com/JinchengGH) |
