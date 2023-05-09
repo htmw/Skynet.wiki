@@ -35,10 +35,7 @@
 
 
 
-# Project Design
-
 # Fall 2022
-
 
 |**Sprints in Fall 2022** |  |  |  |  | Due Date |
 | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -59,7 +56,7 @@
 | **Sprint 7**  |[Presentation](https://youtu.be/4n0-VphI2Yg)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Presentation_sprint%207.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Retrospective_spint7.pdf)| [Metrics](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Metrics_sprint7.pdf)| 2023-04-04 |
 | **Sprint 8**  |[Presentation](https://youtu.be/2hsO1cF0AQ8)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint8/Presentation_sprint%208.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint8/Retrospective_spint8.pdf)| [Metrics](https://github.com/htmw/Skynet/blob/main/documents/sprint8/Metrics_sprint8.pdf)| 2023-05-02 |
 
-**MVP for Fall 2022**
+**MVP for Spring 2023**
 * [Video Demo](https://youtu.be/qEdIaHhN5k8)
 
 
