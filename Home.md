@@ -21,6 +21,7 @@
 | *Techpaper*          | [(view as PDF)](https://github.com/htmw/Skynet/blob/main/documents/SkyNetTechPaper.pdf)|
 
 
+
 # Team INFO
 
 | <img src="https://user-images.githubusercontent.com/82824125/197906865-ce73ad5f-3b67-4b9a-9572-78034e568b71.jpg" width="300px" /> | <img src="https://user-images.githubusercontent.com/82824125/197906866-5770d417-71d2-4720-a918-b481688dc9c2.jpg" width="300px" /> | <img src="https://user-images.githubusercontent.com/82824125/197906780-c81f2354-bf62-458d-85d6-77f11d83e211.png" width="300px" /> |
@@ -58,6 +59,8 @@
 | **Sprint 7**  |[Presentation](https://youtu.be/4n0-VphI2Yg)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Presentation_sprint%207.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Retrospective_spint7.pdf)| [Metrics](https://github.com/htmw/Skynet/blob/main/documents/sprint7/Metrics_sprint7.pdf)| 2023-04-04 |
 | **Sprint 8**  |[Presentation](https://youtu.be/2hsO1cF0AQ8)|[Deliverable Slides](https://github.com/htmw/Skynet/blob/main/documents/sprint8/Presentation_sprint%208.pdf)|[Retrospective](https://github.com/htmw/Skynet/blob/main/documents/sprint8/Retrospective_spint8.pdf)| [Metrics](https://github.com/htmw/Skynet/blob/main/documents/sprint8/Metrics_sprint8.pdf)| 2023-05-02 |
 
+**MVP for Fall 2022**
+* [Video Demo](https://youtu.be/qEdIaHhN5k8)
 
 
 # Communications & Version Control
